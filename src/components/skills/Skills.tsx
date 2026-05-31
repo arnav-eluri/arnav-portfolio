@@ -4,6 +4,31 @@ import { motion } from 'framer-motion'
 import SectionHeading from '@/components/ui/SectionHeading'
 import GlassCard from '@/components/ui/GlassCard'
 import { portfolioData } from '@/lib/data'
+import { 
+  Bot, 
+  Cpu, 
+  Layers, 
+  MessageSquareText, 
+  Network, 
+  ShieldCheck, 
+  Workflow 
+} from 'lucide-react'
+import { 
+  SiAnaconda, 
+  SiCplusplus, 
+  SiGithub, 
+  SiJupyter, 
+  SiNotion, 
+  SiOpencv, 
+  SiPandas, 
+  SiPython, 
+  SiReact, 
+  SiScikitlearn, 
+  SiTensorflow, 
+  SiTypescript 
+} from 'react-icons/si'
+import { FaJava } from 'react-icons/fa6'
+import React from 'react'
 
 const categoryColors = [
   'from-surface-container-high/60 to-surface-container/30',
@@ -11,6 +36,29 @@ const categoryColors = [
   'from-primary/10 to-surface-container/20',
   'from-surface-container-highest/60 to-surface-container-low/30',
 ]
+
+const skillIconMap: Record<string, React.ReactNode> = {
+  'Prompt Engineering': <MessageSquareText size={14} />,
+  'LLM Workflow Design': <Workflow size={14} />,
+  'Agentic AI Systems': <Bot size={14} />,
+  'Autonomous Workflows': <Cpu size={14} />,
+  'AI Safety Validation': <ShieldCheck size={14} />,
+  'Multimodal Pipelines': <Layers size={14} />,
+  'React': <SiReact size={14} />,
+  'TypeScript': <SiTypescript size={14} />,
+  'Python': <SiPython size={14} />,
+  'Java': <FaJava size={14} />,
+  'C++': <SiCplusplus size={14} />,
+  'REST APIs': <Network size={14} />,
+  'scikit-learn': <SiScikitlearn size={14} />,
+  'Pandas': <SiPandas size={14} />,
+  'OpenCV': <SiOpencv size={14} />,
+  'TensorFlow': <SiTensorflow size={14} />,
+  'Git & GitHub': <SiGithub size={14} />,
+  'Notion': <SiNotion size={14} />,
+  'Jupyter Notebook': <SiJupyter size={14} />,
+  'Anaconda': <SiAnaconda size={14} />,
+}
 
 export default function Skills() {
   return (
@@ -41,8 +89,9 @@ export default function Skills() {
                   {cat.skills.map((skill) => (
                     <span
                       key={skill}
-                      className="rounded-lg border border-border-subtle bg-glass px-3 py-1.5 text-xs text-on-surface-variant/85 transition-colors hover:border-primary/30 hover:text-primary"
+                      className="flex items-center gap-1.5 rounded-lg border border-border-subtle bg-glass px-3 py-1.5 text-xs text-on-surface-variant/85 transition-colors hover:border-primary/30 hover:text-primary"
                     >
+                      {skillIconMap[skill]}
                       {skill}
                     </span>
                   ))}
