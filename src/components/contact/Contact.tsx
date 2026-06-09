@@ -23,13 +23,8 @@ export default function Contact() {
   const c = portfolioData.contact
 
   return (
-    <section id="contact" className="px-6 py-20 md:px-10 md:py-28">
+    <section id="contact" className="px-6 py-10 md:px-10 md:py-16">
       <div className="mx-auto max-w-6xl">
-        <SectionHeading
-          title="Get in Touch"
-          subtitle="Let&apos;s build something impactful."
-        />
-
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -37,17 +32,25 @@ export default function Contact() {
           transition={{ duration: 0.5 }}
           className="mx-auto max-w-6xl text-center"
         >
-          <GlassCard className="py-12 md:py-24 px-4 sm:px-8 md:px-12">
-            <div className="mb-12 flex items-center justify-center">
+          <GlassCard className="py-8 md:py-12 px-4 sm:px-8 md:px-12">
+            <div className="mb-8 flex flex-col items-center justify-center gap-4">
               <div className="flex h-16 w-16 items-center justify-center rounded-full border border-outline/35 bg-gradient-to-br from-primary/15 to-secondary/5">
                 <MessageSquare size={28} className="text-primary" />
+              </div>
+              <div>
+                <h2 className="font-heading text-2xl md:text-3xl font-semibold tracking-tight text-on-surface">
+                  Get in Touch
+                </h2>
+                <p className="mt-2 text-sm md:text-base text-on-surface-variant/75">
+                  Let&apos;s build something impactful.
+                </p>
               </div>
             </div>
 
             <div className="grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
               <a
                 href={`mailto:${c.email}`}
-                className="flex flex-col items-center justify-center gap-5 rounded-2xl border border-border-subtle bg-glass/20 py-16 px-6 text-center transition-all duration-300 hover:border-primary/20 hover:bg-glass/30 hover:scale-[1.02] group"
+                className="flex flex-col items-center justify-center gap-3 rounded-2xl border border-border-subtle bg-glass/20 py-8 px-4 text-center transition-all duration-300 hover:border-primary/20 hover:bg-glass/30 hover:scale-[1.02] group"
               >
                 <div className="flex h-14 w-14 items-center justify-center rounded-full bg-primary/5 text-on-surface-variant/60 group-hover:bg-primary/10 group-hover:text-primary transition-all shadow-[0_0_15px_rgba(245,245,220,0.02)]">
                   <Mail size={20} />
@@ -60,7 +63,7 @@ export default function Contact() {
                 href={`https://${c.github}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex flex-col items-center justify-center gap-5 rounded-2xl border border-border-subtle bg-glass/20 py-16 px-6 text-center transition-all duration-300 hover:border-primary/20 hover:bg-glass/30 hover:scale-[1.02] group"
+                className="flex flex-col items-center justify-center gap-3 rounded-2xl border border-border-subtle bg-glass/20 py-8 px-4 text-center transition-all duration-300 hover:border-primary/20 hover:bg-glass/30 hover:scale-[1.02] group"
               >
                 <div className="flex h-14 w-14 items-center justify-center rounded-full bg-primary/5 text-on-surface-variant/60 group-hover:bg-primary/10 group-hover:text-primary transition-all shadow-[0_0_15px_rgba(245,245,220,0.02)]">
                   <GithubIcon />
@@ -73,7 +76,7 @@ export default function Contact() {
                 href={`https://${c.linkedin}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex flex-col items-center justify-center gap-5 rounded-2xl border border-border-subtle bg-glass/20 py-16 px-6 text-center transition-all duration-300 hover:border-primary/20 hover:bg-glass/30 hover:scale-[1.02] group"
+                className="flex flex-col items-center justify-center gap-3 rounded-2xl border border-border-subtle bg-glass/20 py-8 px-4 text-center transition-all duration-300 hover:border-primary/20 hover:bg-glass/30 hover:scale-[1.02] group"
               >
                 <div className="flex h-14 w-14 items-center justify-center rounded-full bg-primary/5 text-on-surface-variant/60 group-hover:bg-primary/10 group-hover:text-primary transition-all shadow-[0_0_15px_rgba(245,245,220,0.02)]">
                   <LinkedinIcon />
@@ -86,7 +89,7 @@ export default function Contact() {
                 href={`https://${c.portfolio}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex flex-col items-center justify-center gap-5 rounded-2xl border border-border-subtle bg-glass/20 py-16 px-6 text-center transition-all duration-300 hover:border-primary/20 hover:bg-glass/30 hover:scale-[1.02] group"
+                className="flex flex-col items-center justify-center gap-3 rounded-2xl border border-border-subtle bg-glass/20 py-8 px-4 text-center transition-all duration-300 hover:border-primary/20 hover:bg-glass/30 hover:scale-[1.02] group"
               >
                 <div className="flex h-14 w-14 items-center justify-center rounded-full bg-primary/5 text-on-surface-variant/60 group-hover:bg-primary/10 group-hover:text-primary transition-all shadow-[0_0_15px_rgba(245,245,220,0.02)]">
                   <Globe size={20} />

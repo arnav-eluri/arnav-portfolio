@@ -5,7 +5,7 @@ export const portfolioData: PortfolioData = {
   tagline: 'Building AI systems that feel practical, reliable, and human.',
   bio: 'Undergraduate engineer at REVA University focused on LLM applications, autonomous systems, multimodal AI, and rapid full-stack development. I enjoy transforming ambitious ideas into production-ready software with strong systems thinking and product execution.',
   hero: {
-    headline: 'Building intelligent systems for the next generation of software.',
+    headline: 'Hi I am Arnav Eluri',
     subheadline:
       'I design AI-powered workflows, multimodal applications, and full-stack products focused on automation, reliability, and real-world usability.',
     primaryCTA: 'Explore Projects',
@@ -134,20 +134,25 @@ export const portfolioData: PortfolioData = {
         'Autonomous Workflows',
         'AI Safety Validation',
         'Multimodal Pipelines',
+        'LangChain',
+        'CrewAI',
+        'ChromaDB',
       ],
     },
     {
       category: 'Development',
-      skills: ['React', 'TypeScript', 'Python', 'Java', 'C++', 'REST APIs'],
+      skills: ['React', 'TypeScript', 'Python', 'Java', 'C++', 'REST APIs', 'FastAPI'],
     },
     {
       category: 'ML & Computer Vision',
       skills: ['scikit-learn', 'Pandas', 'OpenCV', 'TensorFlow'],
     },
     {
-      category: 'Tooling',
+      category: 'Tooling & Automation',
       skills: [
         'Git & GitHub',
+        'n8n',
+        'make.com',
         'Notion',
         'Jupyter Notebook',
         'Anaconda',

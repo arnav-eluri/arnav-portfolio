@@ -11,7 +11,8 @@ import {
   MessageSquareText, 
   Network, 
   ShieldCheck, 
-  Workflow 
+  Workflow,
+  Database
 } from 'lucide-react'
 import { 
   SiAnaconda, 
@@ -25,7 +26,12 @@ import {
   SiReact, 
   SiScikitlearn, 
   SiTensorflow, 
-  SiTypescript 
+  SiTypescript,
+  SiFastapi,
+  SiLangchain,
+  SiCrewai,
+  SiN8N,
+  SiMake
 } from 'react-icons/si'
 import { FaJava } from 'react-icons/fa6'
 import React from 'react'
@@ -58,6 +64,12 @@ const skillIconMap: Record<string, React.ReactNode> = {
   'Notion': <SiNotion size={14} />,
   'Jupyter Notebook': <SiJupyter size={14} />,
   'Anaconda': <SiAnaconda size={14} />,
+  'FastAPI': <SiFastapi size={14} />,
+  'LangChain': <SiLangchain size={14} />,
+  'CrewAI': <SiCrewai size={14} />,
+  'ChromaDB': <Database size={14} />,
+  'n8n': <SiN8N size={14} />,
+  'make.com': <SiMake size={14} />,
 }
 
 export default function Skills() {

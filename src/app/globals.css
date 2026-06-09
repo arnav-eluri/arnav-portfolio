@@ -6,73 +6,73 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  /* Atelier Noir Colors */
-  --color-background: #000;
-  --color-on-background: #e5e2df;
+  /* Technical Elegance Colors */
+  --color-background: #faf9f7;
+  --color-on-background: #1a1c1b;
 
-  --color-surface: #000;
-  --color-surface-dim: #131313;
-  --color-surface-bright: #393939;
+  --color-surface: #faf9f7;
+  --color-surface-dim: #dadad8;
+  --color-surface-bright: #faf9f7;
 
-  --color-surface-container-lowest: #0e0e0e;
-  --color-surface-container-low: #1b1b1b;
-  --color-surface-container: #000;
-  --color-surface-container-high: #2b2b2b;
-  --color-surface-container-highest: #333333;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f4f3f1;
+  --color-surface-container: #efeeec;
+  --color-surface-container-high: #e9e8e6;
+  --color-surface-container-highest: #e3e2e0;
 
-  --color-on-surface: #f5f5dc;
-  --color-on-surface-variant: #d2d2c1;
+  --color-on-surface: #1a1c1b;
+  --color-on-surface-variant: #4c463e;
 
-  --color-outline: #505046;
-  --color-outline-variant: #3c3c35;
+  --color-outline: #7e766c;
+  --color-outline-variant: #cfc5ba;
 
-  --color-primary: #f5f5dc;
-  --color-on-primary: #131313;
-  --color-primary-container: #3c3c35;
-  --color-on-primary-container: #f5f5dc;
+  --color-primary: #675a48;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #80735f;
+  --color-on-primary-container: #fffbff;
 
-  --color-secondary: #d2d2c1;
-  --color-on-secondary: #131313;
-  --color-secondary-container: #2b2b2b;
-  --color-on-secondary-container: #f5f5dc;
+  --color-secondary: #635d57;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #eae1d9;
+  --color-on-secondary-container: #69635d;
 
-  --color-tertiary: #96968c;
-  --color-on-tertiary: #131313;
-  --color-tertiary-container: #1b1b1b;
-  --color-on-tertiary-container: #f5f5dc;
+  --color-tertiary: #5e5c56;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #77746f;
+  --color-on-tertiary-container: #fffbff;
 
-  --color-error: #cf6679;
-  --color-on-error: #131313;
-  --color-error-container: #b00020;
-  --color-on-error-container: #f5f5dc;
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
 
-  --color-inverse-surface: #e5e2df;
-  --color-inverse-on-surface: #31302e;
-  --color-surface-tint: #c8c8b0;
-  --color-inverse-primary: #5e604d;
+  --color-inverse-surface: #2f3130;
+  --color-inverse-on-surface: #f1f1ef;
+  --color-surface-tint: #695d4a;
+  --color-inverse-primary: #d5c4ad;
 
-  --color-primary-fixed: #e4e4cc;
-  --color-primary-fixed-dim: #c8c8b0;
-  --color-on-primary-fixed: #1b1d0e;
-  --color-on-primary-fixed-variant: #474836;
+  --color-primary-fixed: #f2e0c8;
+  --color-primary-fixed-dim: #d5c4ad;
+  --color-on-primary-fixed: #231a0c;
+  --color-on-primary-fixed-variant: #504534;
 
-  --color-secondary-fixed: #e4e3d2;
-  --color-secondary-fixed-dim: #c7c8b7;
-  --color-on-secondary-fixed: #1b1c12;
-  --color-on-secondary-fixed-variant: #46483b;
+  --color-secondary-fixed: #eae1d9;
+  --color-secondary-fixed-dim: #cdc5be;
+  --color-on-secondary-fixed: #1f1b16;
+  --color-on-secondary-fixed-variant: #4b4640;
 
-  --color-tertiary-fixed: #e4e3d8;
-  --color-tertiary-fixed-dim: #c8c7bc;
-  --color-on-tertiary-fixed: #1b1c15;
-  --color-on-tertiary-fixed-variant: #47473f;
+  --color-tertiary-fixed: #e6e2db;
+  --color-tertiary-fixed-dim: #cac6bf;
+  --color-on-tertiary-fixed: #1c1c17;
+  --color-on-tertiary-fixed-variant: #484742;
 
-  --color-surface-variant: #353533;
+  --color-surface-variant: #e3e2e0;
 
-  /* Glassmorphism utilities tailored to Atelier Noir */
-  --color-glass: rgba(27, 27, 27, 0.4);
-  --color-glass-hover: rgba(57, 57, 57, 0.5);
-  --color-border-subtle: rgba(80, 80, 70, 0.2);
-  --color-border-hover: rgba(80, 80, 70, 0.4);
+  /* Glassmorphism utilities tailored to Technical Elegance */
+  --color-glass: rgba(255, 255, 255, 0.4);
+  --color-glass-hover: rgba(255, 255, 255, 0.6);
+  --color-border-subtle: rgba(103, 90, 72, 0.15); /* primary color with low opacity */
+  --color-border-hover: rgba(103, 90, 72, 0.35);
 
   /* Typography */
   --font-sans: 'Geist Variable', sans-serif;
@@ -127,10 +127,11 @@
   }
 
   body {
-    background: var(--color-background);
-    color: var(--color-on-background);
+    background-color: var(--color-background);
+    background-image: radial-gradient(rgba(103, 90, 72, 0.35) 1px, transparent 1px);
+    background-size: 32px 32px;
+    color: var(--color-on-surface-variant);
     font-family: var(--font-sans);
-    @apply bg-background text-foreground;
   }
 
   ::selection {
@@ -140,26 +141,26 @@
 }
 
 @utility glass {
-  background: rgba(27, 27, 27, 0.4);
+  background: rgba(255, 255, 255, 0.4);
   backdrop-filter: blur(12px);
-  border: 1px solid rgba(80, 80, 70, 0.15);
+  border: 1px solid rgba(103, 90, 72, 0.15);
 }
 
 @utility glass-hover {
-  background: rgba(57, 57, 57, 0.5);
+  background: rgba(255, 255, 255, 0.6);
   backdrop-filter: blur(16px);
-  border: 1px solid rgba(80, 80, 70, 0.35);
+  border: 1px solid rgba(103, 90, 72, 0.35);
 }
 
 @utility gradient-text {
-  background: linear-gradient(135deg, #fdfdf9 30%, #eaeae1 100%);
+  background: linear-gradient(135deg, #675a48 30%, #4c463e 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 @utility gradient-border {
-  border-image: linear-gradient(to right, #f5f5dc, #d2d2c1, #96968c) 1;
+  border-image: linear-gradient(to right, #675a48, #cfc5ba, #7e766c) 1;
 }
 
 :root {

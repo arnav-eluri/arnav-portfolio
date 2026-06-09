@@ -84,6 +84,15 @@ export const LampContainer = ({
       {/* Cinematic dark shadow mask to elevate contrast on the text below the light source */}
       <div className="absolute inset-0 z-40 bg-gradient-to-t from-background via-background/80 to-transparent pointer-events-none hidden md:block" />
 
+      {/* Background Dot Grid Overlay for Hero Section */}
+      <div 
+        className="absolute inset-0 z-40 pointer-events-none"
+        style={{
+          backgroundImage: 'radial-gradient(rgba(103, 90, 72, 0.35) 1px, transparent 1px)',
+          backgroundSize: '32px 32px'
+        }}
+      />
+
       {/* Perfectly centered flex block for children text and actions */}
       <div className="relative z-50 flex translate-y-0 md:-translate-y-24 flex-col items-center justify-center text-center px-5 w-full">
         {children}

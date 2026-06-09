@@ -112,9 +112,9 @@ export default function Navbar() {
             aria-label="Toggle menu"
           >
             {mobileOpen ? (
-              <X size={20} className="text-white/70" />
+              <X size={20} className="text-primary" />
             ) : (
-              <Menu size={20} className="text-white/70" />
+              <Menu size={20} className="text-primary" />
             )}
           </button>
         </div>

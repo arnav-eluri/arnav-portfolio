@@ -6,7 +6,7 @@ interface SectionHeadingProps {
 export default function SectionHeading({ title, subtitle }: SectionHeadingProps) {
   return (
     <div className="mb-12 md:mb-16">
-      <h2 className="font-heading text-3xl font-semibold tracking-tight text-[#fdfdf9] md:text-4xl lg:text-5xl">
+      <h2 className="font-heading text-3xl font-semibold tracking-tight text-on-surface md:text-4xl lg:text-5xl">
         {title}
       </h2>
       {subtitle && (
