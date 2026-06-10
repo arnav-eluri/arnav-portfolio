@@ -44,7 +44,7 @@ export default function Blog() {
                   </div>
 
                   {/* Title & Description */}
-                  <h3 className="font-heading text-lg font-semibold text-[#fdfdf9] group-hover:text-primary transition-colors duration-300 leading-snug">
+                  <h3 className="font-heading text-lg font-semibold text-on-surface group-hover:text-primary transition-colors duration-300 leading-snug">
                     {post.title}
                   </h3>
                   <p className="mt-3 text-sm leading-relaxed text-on-surface-variant/75">

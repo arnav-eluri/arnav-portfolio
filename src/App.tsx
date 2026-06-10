@@ -40,10 +40,10 @@ export default function App() {
       <main>
         <Hero />
         <FloatingBanner />
+        <About />
+        <Skills />
         <FeaturedProjects />
         <Experience />
-        <Skills />
-        <About />
         <Education />
         <Blog />
         <Contact />
