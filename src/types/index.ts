@@ -72,7 +72,7 @@ export interface PortfolioData {
     description: string
   }
   projects: Project[]
-  experience: Experience
+  experience: Experience[]
   skillCategories: SkillCategory[]
   about: {
     paragraphs: string[]

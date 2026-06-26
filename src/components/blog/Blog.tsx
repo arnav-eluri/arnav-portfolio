@@ -19,10 +19,11 @@ export default function Blog() {
           subtitle="Thoughts, tutorials, and research notes on building intelligent software."
         />
 
-        <div className="grid gap-6 md:grid-cols-2">
+        <div className="flex gap-6 overflow-x-auto snap-x snap-mandatory pb-8 -mx-6 px-6 md:-mx-10 md:px-10 scroll-smooth scroll-p-6 md:scroll-p-10 [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
           {posts.map((post, i) => (
             <motion.div
               key={post.title}
+              className="shrink-0 w-[85vw] sm:w-[350px] md:w-[400px] snap-start flex"
               initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-50px' }}
@@ -86,6 +87,8 @@ export default function Blog() {
               </GlassCard>
             </motion.div>
           ))}
+          {/* Spacer for proper trailing padding on mobile */}
+          <div className="shrink-0 w-1 md:w-4" aria-hidden="true" />
         </div>
       </div>
     </section>

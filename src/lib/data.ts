@@ -95,35 +95,44 @@ export const portfolioData: PortfolioData = {
       icon: 'shield',
     },
   ],
-  experience: {
-    company: 'Uclid IT',
-    role: 'Software Engineer Intern',
-    period: 'Nov 2024 – Jun 2025',
-    description:
-      'Worked across AI workflows, full-stack systems, and intelligent automation pipelines in a startup environment.',
-    projects: [
-      {
-        name: 'RaveBase',
-        description:
-          'Designed and optimized an internal event management platform supporting 25+ concurrent users with improved authentication and faster query handling.',
-      },
-      {
-        name: 'VFEP',
-        description:
-          'Built ML pipelines using Pandas and scikit-learn across multiple datasets to improve fuel efficiency prediction accuracy.',
-      },
-      {
-        name: 'Pixie',
-        description:
-          'Developed a full-stack image workflow system using OpenCV for Polaroid-style image capture and organization.',
-      },
-      {
-        name: 'URLSD',
-        description:
-          'Improved URL classification accuracy using Random Forest algorithms with 94% precision and recall across 15+ security attributes.',
-      },
-    ],
-  },
+  experience: [
+    {
+      company: 'Seconize',
+      role: 'Software Engineer Intern',
+      period: 'Present',
+      description: 'Building agentic AI workflows and automated cybersecurity solutions.',
+      projects: [],
+    },
+    {
+      company: 'Uclid IT',
+      role: 'Software Engineer Intern',
+      period: 'Nov 2024 – Jun 2025',
+      description:
+        'Worked across AI workflows, full-stack systems, and intelligent automation pipelines in a startup environment.',
+      projects: [
+        {
+          name: 'RaveBase',
+          description:
+            'Designed and optimized an internal event management platform supporting 25+ concurrent users with improved authentication and faster query handling.',
+        },
+        {
+          name: 'VFEP',
+          description:
+            'Built ML pipelines using Pandas and scikit-learn across multiple datasets to improve fuel efficiency prediction accuracy.',
+        },
+        {
+          name: 'Pixie',
+          description:
+            'Developed a full-stack image workflow system using OpenCV for Polaroid-style image capture and organization.',
+        },
+        {
+          name: 'URLSD',
+          description:
+            'Improved URL classification accuracy using Random Forest algorithms with 94% precision and recall across 15+ security attributes.',
+        },
+      ],
+    },
+  ],
   skillCategories: [
     {
       category: 'AI & Intelligent Systems',
@@ -191,6 +200,21 @@ export const portfolioData: PortfolioData = {
     cta: 'Start a Conversation',
   },
   posts: [
+    {
+      title: 'Large Language Model Emotion Classification with GoEmotions Dataset',
+      description: 'An exploration of using LLMs to classify human emotions from text. Discovered interesting discrepancies between AI perception and human labelers on "Mixed Messages", and addressed them via prompt engineering strategies.',
+      date: 'June 26, 2026',
+      readTime: '5 min read',
+      category: 'NLP / Prompt Engineering',
+      href: 'https://www.linkedin.com/posts/arnav-eluri_artificialintelligence-machinelearning-promptengineering-share-7472320878991745024-OhKd/',
+      highlights: [
+        'Used LLMs to classify human emotions from text using the GoEmotions dataset',
+        'Compared AI perception vs human labelers on "Mixed Messages"',
+        'Employed prompt engineering strategies like assigning an Expert persona',
+        'Lowered temperature to 0.0 for deterministic responses'
+      ],
+      stack: 'Prompt Engineering · NLP · Data Science · Gemini API'
+    },
     {
       title: 'Can Temperature Make LLMs Hallucinate?',
       description: 'An empirical evaluation across temperatures 0.0 - 1.3 verifying semantic similarity and lexical diversity. Results show temperature affects how a model speaks before affecting what it knows.',
