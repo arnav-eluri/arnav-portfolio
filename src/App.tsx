@@ -1,77 +1,42 @@
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import Lenis from 'lenis'
+import Loader from '@/components/loader/Loader'
 import Navbar from '@/components/navbar/Navbar'
 import Hero from '@/components/hero/Hero'
-import StatsStrip from '@/components/stats-strip/StatsStrip'
-import FloatingBanner from '@/components/banner/FloatingBanner'
 import FeaturedProjects from '@/components/projects/FeaturedProjects'
 import Experience from '@/components/experience/Experience'
-import Skills from '@/components/skills/Skills'
-import About from '@/components/about/About'
-import Education from '@/components/education/Education'
-import Blog from '@/components/blog/Blog'
 import Contact from '@/components/contact/Contact'
+import TechMarquee from '@/components/marquee/TechMarquee'
 
 export default function App() {
+  const [loaderFading, setLoaderFading] = useState(false)
+  const [loaderGone, setLoaderGone] = useState(false)
+
   useEffect(() => {
-    const lenis = new Lenis({
-      lerp: 0.07,
-      orientation: 'vertical',
-      gestureOrientation: 'vertical',
-      smoothWheel: true,
-      wheelMultiplier: 1.0,
-    })
+    // Start fading loader after 2.5s, remove it at 3s
+    const fadeTimer = setTimeout(() => setLoaderFading(true), 2500)
+    const goneTimer = setTimeout(() => setLoaderGone(true), 3000)
+    return () => { clearTimeout(fadeTimer); clearTimeout(goneTimer) }
+  }, [])
 
-    function raf(time: number) {
-      lenis.raf(time)
-      requestAnimationFrame(raf)
-    }
-
+  useEffect(() => {
+    const lenis = new Lenis({ lerp: 0.12, orientation: 'vertical', smoothWheel: true })
+    const raf = (t: number) => { lenis.raf(t); requestAnimationFrame(raf) }
     requestAnimationFrame(raf)
-
-    return () => {
-      lenis.destroy()
-    }
+    return () => lenis.destroy()
   }, [])
 
   return (
     <>
+      {!loaderGone && <Loader fading={loaderFading} />}
       <Navbar />
       <main>
         <Hero />
-        <FloatingBanner />
-        <About />
-        <Skills />
+        <TechMarquee />
         <FeaturedProjects />
         <Experience />
-        <Education />
-        <Blog />
         <Contact />
       </main>
-      <footer className="border-t border-border-subtle px-6 py-8 md:px-10 bg-surface-container-lowest/30">
-        <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 text-center text-xs text-on-surface-variant/35 md:flex-row md:text-left">
-          <p>&copy; {new Date().getFullYear()} Arnav Eluri.</p>
-          <p>
-            <a
-              href="https://github.com/arnav-eluri"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="transition-colors hover:text-primary"
-            >
-              GitHub
-            </a>
-            <span className="mx-2">·</span>
-            <a
-              href="https://linkedin.com/in/arnav-eluri"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="transition-colors hover:text-primary"
-            >
-              LinkedIn
-            </a>
-          </p>
-        </div>
-      </footer>
     </>
   )
 }
