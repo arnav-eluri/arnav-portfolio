@@ -13,7 +13,7 @@
   </head>
   <body>
     <nav class="nav">
-      <a href="#top" class="active">Home</a>
+      <a href="#" class="active">Home</a>
       <a href="#about">About</a>
       <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
@@ -22,7 +22,7 @@
     </nav>
 
     <main>
-      <section id="top" class="intro">
+      <section id="about" class="intro">
         <h1>Arnav Eluri</h1>
         <p>I'm an AI engineer. I build LLM-powered workflows, autonomous agents, and the backend that keeps them running.</p>
         <p>Undergraduate at REVA University. Recently an intern at Seconize Technologies and Uclid IT, where I worked on regulatory pipelines, on-premise LLM infrastructure, and ML for URL security.</p>
@@ -140,5 +140,20 @@
     <footer class="footer">
       <span>© 2026 Arnav Eluri</span>
     </footer>
+
+    <script>
+      // Smooth-scroll every in-page link (nav and buttons); "#" goes to the top
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      document.querySelectorAll('a[href^="#"]').forEach((link) => {
+        link.addEventListener('click', (e) => {
+          const hash = link.getAttribute('href');
+          const target = hash === '#' ? document.documentElement : document.querySelector(hash);
+          if (!target) return;
+          e.preventDefault();
+          target.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+          history.replaceState(null, '', hash);
+        });
+      });
+    </script>
   </body>
 </html>
