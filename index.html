@@ -2,17 +2,143 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/x-icon" href="/src/app/favicon.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Arnav Eluri </title>
+    <title>Arnav Eluri</title>
     <meta name="description" content="Portfolio of Arnav Eluri — AI engineer focused on LLM applications, autonomous systems, and multimodal AI." />
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" href="public/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
   </head>
-  <body class="min-h-full antialiased">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+  <body>
+    <nav class="nav">
+      <a href="#top" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#research">Research</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+      <section id="top" class="intro">
+        <h1>Arnav Eluri</h1>
+        <p>I'm an AI engineer. I build LLM-powered workflows, autonomous agents, and the backend that keeps them running.</p>
+        <p>Undergraduate at REVA University. Recently an intern at Seconize Technologies and Uclid IT, where I worked on regulatory pipelines, on-premise LLM infrastructure, and ML for URL security.</p>
+        <p>Outside of work I build side projects in cybersecurity, computer vision and applied AI.</p>
+        <a href="#contact" class="button">Get in touch</a>
+      </section>
+
+      <section id="projects" class="section">
+        <h2>Projects <span>Selected work</span></h2>
+        <ul class="list">
+          <li>
+            <div>
+              <h3>CrimeDNA</h3>
+              <p>ML system analysing 50,000+ FIRs for risk scores, crime forecasting and hotspots across 30+ districts.</p>
+            </div>
+            <a href="https://github.com/arnav-eluri/crime_dna" target="_blank" rel="noopener noreferrer">Code ↗</a>
+          </li>
+          <li>
+            <div>
+              <h3>Threat Intel Platform</h3>
+              <p>Scraping pipeline for 250+ malware records, with STIX reports and a filterable dashboard.</p>
+            </div>
+            <a href="https://github.com/arnav-eluri/threat_intelligence_platform" target="_blank" rel="noopener noreferrer">Code ↗</a>
+          </li>
+          <li>
+            <div>
+              <h3>SecuX</h3>
+              <p>Multi-agent cybersecurity platform that reconstructs attack chains and writes intelligence reports.</p>
+            </div>
+            <a href="https://github.com/arnav-eluri/SecuX" target="_blank" rel="noopener noreferrer">Code ↗</a>
+          </li>
+          <li>
+            <div>
+              <h3>Meal-4-All</h3>
+              <p>Budget-friendly meal planner with an AI vision grocery scanner and cooking steps.</p>
+            </div>
+            <a href="https://github.com/arnav-eluri/meal-4-all" target="_blank" rel="noopener noreferrer">Code ↗</a>
+          </li>
+          <li>
+            <div>
+              <h3>Image Classifier</h3>
+              <p>Wildlife classifier using MobileNetV2 transfer learning, at 85% validation accuracy.</p>
+            </div>
+            <a href="https://github.com/arnav-eluri/ImageClassfication" target="_blank" rel="noopener noreferrer">Code ↗</a>
+          </li>
+          <li>
+            <div>
+              <h3>AidGen</h3>
+              <p>Offline emergency-response assistant powered by Mistral 7B, with sub-200ms inference.</p>
+            </div>
+            <a href="https://github.com/arnav-eluri" target="_blank" rel="noopener noreferrer">Code ↗</a>
+          </li>
+        </ul>
+      </section>
+
+      <section id="experience" class="section">
+        <h2>Experience</h2>
+        <ul class="list">
+          <li>
+            <div>
+              <h3>Software Engineer Intern <span class="company">· Seconize Technologies</span></h3>
+              <p class="meta">June 2025 – Present · Bengaluru, India</p>
+              <p>Built a regulatory pipeline across 10+ regulators, cutting manual monitoring by ~60%. Deployed an on-premise AI assistant on vLLM for safe internal LLM access.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Software Engineer Intern <span class="company">· Uclid IT</span></h3>
+              <p class="meta">Nov 2024 – Jun 2025 · Hyderabad, Telangana</p>
+              <p>Improved backend infrastructure for 25+ concurrent users. Built ML and computer vision workflows with 94% precision and recall for URL security classification.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="research" class="section">
+        <h2>Research</h2>
+        <ul class="list">
+          <li>
+            <div>
+              <h3>A Curated Keyword Store as a Complement to RAG for Closed-Domain Question Answering</h3>
+              <p class="meta">Preprint · Zenodo, November 2026</p>
+              <p>Proposes a curated keyword store as a deterministic retrieval layer that falls back to RAG. The hybrid scored highest in a small feasibility study on ten factoid questions.</p>
+            </div>
+            <a href="https://doi.org/10.5281/zenodo.24130103" target="_blank" rel="noopener noreferrer">Paper ↗</a>
+          </li>
+          <li>
+            <div>
+              <h3>Emotion Classification with LLMs (GoEmotions)</h3>
+              <p class="meta">28 emotion categories</p>
+              <p>Compared LLM output with human labels and found that on mixed messages, such as an apology with affection, the model tends to pick Caring where humans pick Sadness. Improved results with an expert persona, edge-case warnings and temperature 0.0.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Temperature and Hallucination in LLMs</h3>
+              <p class="meta">Temperatures 0.0 – 1.3</p>
+              <p>Found that higher temperature raised creativity and lexical diversity without a strong rise in hallucination on easy factual questions. Temperature changes how a model speaks more than what it knows.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="contact" class="section">
+        <h2>Contact</h2>
+        <p>Open to internships and full-time roles in AI engineering and backend development.</p>
+        <div class="links">
+          <a href="mailto:arnav.eluri@gmail.com">Email</a>
+          <a href="https://github.com/arnav-eluri" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://linkedin.com/in/arnav-eluri" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>© 2026 Arnav Eluri</span>
+    </footer>
   </body>
 </html>

@@ -1,24 +1,18 @@
 # Arnav Eluri — Portfolio
 
-Personal portfolio built with Vite + React + TypeScript + Tailwind CSS v4.
+A simple static portfolio site: one `index.html` and one `style.css`. No build step, no dependencies.
 
-## Stack
+## Structure
 
-- **Framework** — Vite + React 18 + TypeScript
-- **Styling** — Tailwind CSS v4, CSS custom properties
-- **Animation** — Framer Motion (hero tunnel), RAF loops (marquee, preloader)
-- **Fonts** — Coolvetica (headings), Space Grotesk (body)
-- **Smooth scroll** — Lenis
+- `index.html` — all content
+- `style.css` — all styles
+- `public/fonts/` — Coolvetica (headings); Space Grotesk (body) is loaded from Google Fonts
+- `public/favicon.ico` — favicon
 
-## Dev
+## View locally
 
-```bash
-npm install
-npm run dev
-```
-
-## Build
+Open `index.html` in a browser, or serve the folder:
 
 ```bash
-npm run build
+python -m http.server 8000
 ```
