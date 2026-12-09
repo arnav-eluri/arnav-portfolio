@@ -60,6 +60,8 @@ main, .footer {
   color: #b5b5b5;
   margin-bottom: 16px;
 }
+.highlight { color: #90ee90; }
+
 .button {
   display: inline-block;
   margin-top: 12px;
@@ -101,6 +103,8 @@ main, .footer {
 .list p { color: var(--muted); font-size: 14px; margin-top: 2px; }
 .list .meta { font-size: 13px; margin-top: 2px; }
 .list .company { color: var(--muted); font-weight: 400; }
+.list ul { margin-top: 6px; padding-left: 18px; color: var(--muted); font-size: 14px; }
+.list ul li { display: list-item; padding: 2px 0; border: none; }
 .list li > a {
   font-size: 14px;
   color: var(--muted);
