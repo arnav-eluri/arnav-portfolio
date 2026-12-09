@@ -1,18 +1,23 @@
 # Arnav Eluri — Portfolio
 
-A simple static portfolio site: one `index.html` and one `style.css`. No build step, no dependencies.
+A static portfolio site built with [Vite](https://vite.dev).
 
 ## Structure
 
 - `index.html` — all content
 - `style.css` — all styles
-- `public/fonts/` — Coolvetica (headings); Space Grotesk (body) is loaded from Google Fonts
-- `public/favicon.ico` — favicon
+- `public/favicon.ico` — favicon (served at `/favicon.ico`)
 
-## View locally
-
-Open `index.html` in a browser, or serve the folder:
+## Run locally
 
 ```bash
-python -m http.server 8000
+npm install
+npm run dev
 ```
+
+Then open http://localhost:5173.
+
+## Other scripts
+
+- `npm run build` — production build into `dist/`
+- `npm run preview` — serve the built `dist/` folder locally
