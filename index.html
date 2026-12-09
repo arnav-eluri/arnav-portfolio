@@ -146,15 +146,29 @@
     </footer>
 
     <script>
-      // Smooth-scroll every in-page link (nav and buttons); "#" goes to the top
+      // Eased scroll for every in-page link (nav and buttons); "#" goes to the top
       const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const easeInOut = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+      function scrollToY(y, duration = 900) {
+        const startY = window.scrollY;
+        const dist = y - startY;
+        if (reduceMotion || !dist) return window.scrollTo(0, y);
+        const start = performance.now();
+        const step = (now) => {
+          const p = Math.min((now - start) / duration, 1);
+          window.scrollTo(0, startY + dist * easeInOut(p));
+          if (p < 1) requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+      }
       document.querySelectorAll('a[href^="#"]').forEach((link) => {
         link.addEventListener('click', (e) => {
           const hash = link.getAttribute('href');
           const target = hash === '#' ? document.documentElement : document.querySelector(hash);
           if (!target) return;
           e.preventDefault();
-          target.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+          const y = hash === '#' ? 0 : target.getBoundingClientRect().top + window.scrollY;
+          scrollToY(y);
           history.replaceState(null, '', hash);
         });
       });

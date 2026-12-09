@@ -8,14 +8,19 @@
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
-/* Smooth in-page scrolling for nav and button links; off for reduced-motion users */
-html { scroll-behavior: smooth; }
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-}
 
+/* From Uiverse.io by kandalgaonkarshubham - https://uiverse.io/kandalgaonkarshubham/perfect-panther-30
+   MIT License, Copyright (c) csemszepp, kandalgaonkarshubham (Shubham Kandalgaonkar) */
 body {
-  background: var(--bg);
+  --pat-s: 37px;
+  --pat-c: transparent, rgba(144, 238, 144, 0.01) 0.5deg 119.5deg, transparent 120deg;
+  --pat-g1: conic-gradient(from 60deg at 56.25% calc(425% / 6), var(--pat-c));
+  --pat-g2: conic-gradient(from 180deg at 43.75% calc(425% / 6), var(--pat-c));
+  --pat-g3: conic-gradient(from -60deg at 50% calc(175% / 12), var(--pat-c));
+  background: var(--pat-g1), var(--pat-g1) var(--pat-s) calc(1.73 * var(--pat-s)), var(--pat-g2),
+    var(--pat-g2) var(--pat-s) calc(1.73 * var(--pat-s)), var(--pat-g3) var(--pat-s) 0,
+    var(--pat-g3) 0 calc(1.73 * var(--pat-s)), var(--bg);
+  background-size: calc(2 * var(--pat-s)) calc(3.46 * var(--pat-s));
   color: var(--text);
   font-family: var(--sans);
   font-size: 15px;
