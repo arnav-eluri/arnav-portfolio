@@ -1,6 +1,6 @@
 @font-face {
-  font-family: 'Discographica';
-  src: url('/fonts/Discographica.ttf') format('truetype');
+  font-family: 'Coolvetica';
+  src: url('/fonts/Coolvetica.otf') format('opentype');
   font-display: swap;
 }
 
@@ -10,7 +10,7 @@
   --muted: #8a8a8a;
   --line: #222;
   --accent: #ff4d4f;
-  --sans: 'Discographica', system-ui, -apple-system, sans-serif;
+  --sans: 'Inter', system-ui, -apple-system, sans-serif;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -67,7 +67,7 @@ main, .footer {
 
 /* Intro */
 .intro { padding: 72px 0 56px; }
-.intro h1 { font-size: 28px; font-weight: 500; margin-bottom: 20px; }
+.intro h1 { font-family: 'Coolvetica', var(--sans); font-size: 28px; font-weight: 500; margin-bottom: 20px; }
 .intro p {
   color: #b5b5b5;
   margin-bottom: 16px;
