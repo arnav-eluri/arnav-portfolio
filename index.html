@@ -6,9 +6,6 @@
     <title>Arnav Eluri</title>
     <meta name="description" content="Portfolio of Arnav Eluri — AI engineer focused on LLM applications, autonomous systems, and multimodal AI." />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -18,7 +15,6 @@
       <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
       <a href="#research">Research</a>
-      <a href="#contact">Contact</a>
     </nav>
 
     <main>
@@ -87,7 +83,7 @@
               <p class="meta">June 2025 – December 2026 · Bengaluru, India</p>
               <ul>
                 <li>Built a regulatory pipeline across 10+ regulators that auto-flags cyber circulars, cutting manual monitoring by <span class="highlight">about 60%</span>.</li>
-                <li>Fixed 15+ bugs across 3-week sprints.</li>
+                <li>Fixed 30+ bugs over six months across multiple 3-week sprints.</li>
                 <li>Deployed an on-premise AI assistant on vLLM for chat and code help, giving teams LLM access without company data leaving the infrastructure.</li>
               </ul>
             </div>
@@ -128,6 +124,24 @@
             </div>
           </li>
         </ul>
+
+        <div class="flow" aria-label="Workflow of the curated keyword store paper">
+          <p class="flow-title">How the system answers a question</p>
+          <div class="flow-row">
+            <div class="flow-node">A question comes in</div>
+            <span class="flow-arrow">→</span>
+            <div class="flow-node">Look for a curated note on the topic<small>and skip any that are out of date</small></div>
+            <span class="flow-arrow">→</span>
+            <div class="flow-branch">
+              <div class="flow-node accent"><small>Found a current note</small>Use that note, plus search results</div>
+              <div class="flow-node"><small>Nothing found</small>Search the newspaper text instead</div>
+            </div>
+            <span class="flow-arrow">→</span>
+            <div class="flow-node">An AI writes the answer<small>qwen3-27b on Groq</small></div>
+            <span class="flow-arrow">→</span>
+            <div class="flow-node">The answer is graded<small>out of 10, with precision and F1</small></div>
+          </div>
+        </div>
       </section>
 
       <section id="contact" class="section">
